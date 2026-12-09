@@ -6,6 +6,8 @@ Penetration tester and red team operator leading the offensive security team at 
 
 I hold a degree in **Cybersecurity and Information Assurance** along with offensive certifications including **OSCP**, **OSWP**, and **CEH**, as well as defensive certifications from SonicWall, Fortinet, BlackBerry, SentinelOne, and Extreme Networks.
 
+Contributor to Artex and builder of exploits. 
+
 ---
 
 ## CVEs
